@@ -1,0 +1,1202 @@
+[
+  {
+    "product_id": "PROD_0001",
+    "product_name": "Heavy-Duty Coffee Maker",
+    "category": "Sports & Outdoors",
+    "cost": 181.41,
+    "price": 411.25,
+    "stock_quantity": 32
+  },
+  {
+    "product_id": "PROD_0002",
+    "product_name": "Heavy-Duty Running Shoes",
+    "category": "Electronics",
+    "cost": 164.47,
+    "price": 220.1,
+    "stock_quantity": 411
+  },
+  {
+    "product_id": "PROD_0003",
+    "product_name": "Premium Desk Lamp",
+    "category": "Electronics",
+    "cost": 44.52,
+    "price": 72.95,
+    "stock_quantity": 499
+  },
+  {
+    "product_id": "PROD_0004",
+    "product_name": "Ergonomic Headphones",
+    "category": "Sports & Outdoors",
+    "cost": 138.4,
+    "price": 264.3,
+    "stock_quantity": 88
+  },
+  {
+    "product_id": "PROD_0005",
+    "product_name": "Premium Coffee Maker",
+    "category": "Beauty",
+    "cost": 70.42,
+    "price": 95.56,
+    "stock_quantity": 189
+  },
+  {
+    "product_id": "PROD_0006",
+    "product_name": "Wireless Coffee Maker",
+    "category": "Electronics",
+    "cost": 112.91,
+    "price": 199.88,
+    "stock_quantity": 405
+  },
+  {
+    "product_id": "PROD_0007",
+    "product_name": "Wireless Smartwatch",
+    "category": "Electronics",
+    "cost": 170.24,
+    "price": 339.83,
+    "stock_quantity": 3
+  },
+  {
+    "product_id": "PROD_0008",
+    "product_name": "Heavy-Duty Backpack",
+    "category": "Books",
+    "cost": 6.41,
+    "price": 15.41,
+    "stock_quantity": 355
+  },
+  {
+    "product_id": "PROD_0009",
+    "product_name": "Ergonomic Coffee Maker",
+    "category": "Beauty",
+    "cost": 162.45,
+    "price": 358.09,
+    "stock_quantity": 138
+  },
+  {
+    "product_id": "PROD_0010",
+    "product_name": "Heavy-Duty Headphones",
+    "category": "Sports & Outdoors",
+    "cost": 107.0,
+    "price": 185.71,
+    "stock_quantity": 92
+  },
+  {
+    "product_id": "PROD_0011",
+    "product_name": "Smart Desk Lamp",
+    "category": "Books",
+    "cost": 144.85,
+    "price": 289.07,
+    "stock_quantity": 2
+  },
+  {
+    "product_id": "PROD_0012",
+    "product_name": "Pro Blender",
+    "category": "Home & Kitchen",
+    "cost": 113.75,
+    "price": 164.88,
+    "stock_quantity": 441
+  },
+  {
+    "product_id": "PROD_0013",
+    "product_name": "Ergonomic Backpack",
+    "category": "Electronics",
+    "cost": 153.42,
+    "price": 291.75,
+    "stock_quantity": 99
+  },
+  {
+    "product_id": "PROD_0014",
+    "product_name": "Portable Smartwatch",
+    "category": "Clothing",
+    "cost": 26.97,
+    "price": 37.6,
+    "stock_quantity": 81
+  },
+  {
+    "product_id": "PROD_0015",
+    "product_name": "Smart Running Shoes",
+    "category": "Books",
+    "cost": 135.68,
+    "price": 170.42,
+    "stock_quantity": 128
+  },
+  {
+    "product_id": "PROD_0016",
+    "product_name": "Wireless Mechanical Keyboard",
+    "category": "Beauty",
+    "cost": 70.19,
+    "price": 157.7,
+    "stock_quantity": 26
+  },
+  {
+    "product_id": "PROD_0017",
+    "product_name": "Portable Yoga Mat",
+    "category": "Electronics",
+    "cost": 185.35,
+    "price": 264.8,
+    "stock_quantity": 36
+  },
+  {
+    "product_id": "PROD_0018",
+    "product_name": "Eco-friendly Water Bottle",
+    "category": "Clothing",
+    "cost": 179.54,
+    "price": 383.82,
+    "stock_quantity": 382
+  },
+  {
+    "product_id": "PROD_0019",
+    "product_name": "Eco-friendly Running Shoes",
+    "category": "Electronics",
+    "cost": 136.99,
+    "price": 222.39,
+    "stock_quantity": 121
+  },
+  {
+    "product_id": "PROD_0020",
+    "product_name": "Ergonomic Mechanical Keyboard",
+    "category": "Books",
+    "cost": 148.86,
+    "price": 346.97,
+    "stock_quantity": 299
+  },
+  {
+    "product_id": "PROD_0021",
+    "product_name": "Heavy-Duty Smartwatch",
+    "category": "Clothing",
+    "cost": 99.46,
+    "price": 234.49,
+    "stock_quantity": 198
+  },
+  {
+    "product_id": "PROD_0022",
+    "product_name": "Eco-friendly Backpack",
+    "category": "Clothing",
+    "cost": 77.83,
+    "price": 139.71,
+    "stock_quantity": 171
+  },
+  {
+    "product_id": "PROD_0023",
+    "product_name": "Ultra Mechanical Keyboard",
+    "category": "Books",
+    "cost": 29.81,
+    "price": 62.6,
+    "stock_quantity": 234
+  },
+  {
+    "product_id": "PROD_0024",
+    "product_name": "Smart Blender",
+    "category": "Clothing",
+    "cost": 86.55,
+    "price": 189.41,
+    "stock_quantity": 404
+  },
+  {
+    "product_id": "PROD_0025",
+    "product_name": "Heavy-Duty Yoga Mat",
+    "category": "Clothing",
+    "cost": 159.94,
+    "price": 390.03,
+    "stock_quantity": 44
+  },
+  {
+    "product_id": "PROD_0026",
+    "product_name": "Ergonomic Blender",
+    "category": "Books",
+    "cost": 85.28,
+    "price": 160.18,
+    "stock_quantity": 428
+  },
+  {
+    "product_id": "PROD_0027",
+    "product_name": "Ergonomic Running Shoes",
+    "category": "Home & Kitchen",
+    "cost": 95.24,
+    "price": 116.08,
+    "stock_quantity": 222
+  },
+  {
+    "product_id": "PROD_0028",
+    "product_name": "Ultra Blender",
+    "category": "Electronics",
+    "cost": 118.0,
+    "price": 278.41,
+    "stock_quantity": 213
+  },
+  {
+    "product_id": "PROD_0029",
+    "product_name": "Compact Headphones",
+    "category": "Books",
+    "cost": 196.14,
+    "price": 245.58,
+    "stock_quantity": 271
+  },
+  {
+    "product_id": "PROD_0030",
+    "product_name": "Pro Smartwatch",
+    "category": "Books",
+    "cost": 81.89,
+    "price": 184.47,
+    "stock_quantity": 123
+  },
+  {
+    "product_id": "PROD_0031",
+    "product_name": "Premium Running Shoes",
+    "category": "Clothing",
+    "cost": 21.2,
+    "price": 46.19,
+    "stock_quantity": 183
+  },
+  {
+    "product_id": "PROD_0032",
+    "product_name": "Portable Backpack",
+    "category": "Clothing",
+    "cost": 62.68,
+    "price": 127.99,
+    "stock_quantity": 360
+  },
+  {
+    "product_id": "PROD_0033",
+    "product_name": "Portable Smartwatch",
+    "category": "Clothing",
+    "cost": 94.56,
+    "price": 183.59,
+    "stock_quantity": 447
+  },
+  {
+    "product_id": "PROD_0034",
+    "product_name": "Portable Headphones",
+    "category": "Beauty",
+    "cost": 142.11,
+    "price": 204.7,
+    "stock_quantity": 36
+  },
+  {
+    "product_id": "PROD_0035",
+    "product_name": "Smart Water Bottle",
+    "category": "Home & Kitchen",
+    "cost": 80.05,
+    "price": 167.94,
+    "stock_quantity": 357
+  },
+  {
+    "product_id": "PROD_0036",
+    "product_name": "Pro Blender",
+    "category": "Home & Kitchen",
+    "cost": 189.49,
+    "price": 361.01,
+    "stock_quantity": 376
+  },
+  {
+    "product_id": "PROD_0037",
+    "product_name": "Eco-friendly Headphones",
+    "category": "Electronics",
+    "cost": 186.79,
+    "price": 349.14,
+    "stock_quantity": 196
+  },
+  {
+    "product_id": "PROD_0038",
+    "product_name": "Ultra Yoga Mat",
+    "category": "Beauty",
+    "cost": 76.29,
+    "price": 152.95,
+    "stock_quantity": 34
+  },
+  {
+    "product_id": "PROD_0039",
+    "product_name": "Eco-friendly Running Shoes",
+    "category": "Sports & Outdoors",
+    "cost": 114.35,
+    "price": 252.22,
+    "stock_quantity": 58
+  },
+  {
+    "product_id": "PROD_0040",
+    "product_name": "Ergonomic Running Shoes",
+    "category": "Home & Kitchen",
+    "cost": 131.56,
+    "price": 283.98,
+    "stock_quantity": 180
+  },
+  {
+    "product_id": "PROD_0041",
+    "product_name": "Wireless Mechanical Keyboard",
+    "category": "Home & Kitchen",
+    "cost": 180.1,
+    "price": 334.02,
+    "stock_quantity": 176
+  },
+  {
+    "product_id": "PROD_0042",
+    "product_name": "Portable Yoga Mat",
+    "category": "Beauty",
+    "cost": 93.22,
+    "price": 172.63,
+    "stock_quantity": 422
+  },
+  {
+    "product_id": "PROD_0043",
+    "product_name": "Pro Running Shoes",
+    "category": "Books",
+    "cost": 108.91,
+    "price": 172.07,
+    "stock_quantity": 44
+  },
+  {
+    "product_id": "PROD_0044",
+    "product_name": "Pro Mechanical Keyboard",
+    "category": "Clothing",
+    "cost": 20.63,
+    "price": 48.84,
+    "stock_quantity": 141
+  },
+  {
+    "product_id": "PROD_0045",
+    "product_name": "Ergonomic Yoga Mat",
+    "category": "Beauty",
+    "cost": 26.84,
+    "price": 37.37,
+    "stock_quantity": 11
+  },
+  {
+    "product_id": "PROD_0046",
+    "product_name": "Ultra Smartwatch",
+    "category": "Home & Kitchen",
+    "cost": 62.17,
+    "price": 152.97,
+    "stock_quantity": 215
+  },
+  {
+    "product_id": "PROD_0047",
+    "product_name": "Pro Headphones",
+    "category": "Clothing",
+    "cost": 91.55,
+    "price": 186.59,
+    "stock_quantity": 427
+  },
+  {
+    "product_id": "PROD_0048",
+    "product_name": "Eco-friendly Desk Lamp",
+    "category": "Books",
+    "cost": 189.75,
+    "price": 386.72,
+    "stock_quantity": 303
+  },
+  {
+    "product_id": "PROD_0049",
+    "product_name": "Portable Backpack",
+    "category": "Sports & Outdoors",
+    "cost": 134.84,
+    "price": 254.74,
+    "stock_quantity": 67
+  },
+  {
+    "product_id": "PROD_0050",
+    "product_name": "Ergonomic Smartwatch",
+    "category": "Home & Kitchen",
+    "cost": 180.16,
+    "price": 287.98,
+    "stock_quantity": 497
+  },
+  {
+    "product_id": "PROD_0051",
+    "product_name": "Smart Smartwatch",
+    "category": "Clothing",
+    "cost": 61.19,
+    "price": 140.69,
+    "stock_quantity": 316
+  },
+  {
+    "product_id": "PROD_0052",
+    "product_name": "Ultra Coffee Maker",
+    "category": "Clothing",
+    "cost": 185.21,
+    "price": 393.64,
+    "stock_quantity": 121
+  },
+  {
+    "product_id": "PROD_0053",
+    "product_name": "Portable Backpack",
+    "category": "Home & Kitchen",
+    "cost": 27.8,
+    "price": 69.27,
+    "stock_quantity": 94
+  },
+  {
+    "product_id": "PROD_0054",
+    "product_name": "Eco-friendly Coffee Maker",
+    "category": "Home & Kitchen",
+    "cost": 45.01,
+    "price": 95.39,
+    "stock_quantity": 229
+  },
+  {
+    "product_id": "PROD_0055",
+    "product_name": "Wireless Water Bottle",
+    "category": "Books",
+    "cost": 110.27,
+    "price": 155.63,
+    "stock_quantity": 393
+  },
+  {
+    "product_id": "PROD_0056",
+    "product_name": "Wireless Yoga Mat",
+    "category": "Sports & Outdoors",
+    "cost": 33.35,
+    "price": 59.88,
+    "stock_quantity": 169
+  },
+  {
+    "product_id": "PROD_0057",
+    "product_name": "Heavy-Duty Coffee Maker",
+    "category": "Sports & Outdoors",
+    "cost": 131.21,
+    "price": 207.87,
+    "stock_quantity": 373
+  },
+  {
+    "product_id": "PROD_0058",
+    "product_name": "Portable Headphones",
+    "category": "Clothing",
+    "cost": 181.84,
+    "price": 322.72,
+    "stock_quantity": 347
+  },
+  {
+    "product_id": "PROD_0059",
+    "product_name": "Ergonomic Smartwatch",
+    "category": "Home & Kitchen",
+    "cost": 112.44,
+    "price": 179.96,
+    "stock_quantity": 47
+  },
+  {
+    "product_id": "PROD_0060",
+    "product_name": "Compact Running Shoes",
+    "category": "Home & Kitchen",
+    "cost": 68.64,
+    "price": 136.63,
+    "stock_quantity": 100
+  },
+  {
+    "product_id": "PROD_0061",
+    "product_name": "Pro Yoga Mat",
+    "category": "Books",
+    "cost": 9.4,
+    "price": 17.86,
+    "stock_quantity": 99
+  },
+  {
+    "product_id": "PROD_0062",
+    "product_name": "Wireless Desk Lamp",
+    "category": "Books",
+    "cost": 100.64,
+    "price": 199.68,
+    "stock_quantity": 75
+  },
+  {
+    "product_id": "PROD_0063",
+    "product_name": "Wireless Backpack",
+    "category": "Home & Kitchen",
+    "cost": 144.61,
+    "price": 253.93,
+    "stock_quantity": 179
+  },
+  {
+    "product_id": "PROD_0064",
+    "product_name": "Ergonomic Smartwatch",
+    "category": "Beauty",
+    "cost": 65.08,
+    "price": 115.79,
+    "stock_quantity": 212
+  },
+  {
+    "product_id": "PROD_0065",
+    "product_name": "Premium Water Bottle",
+    "category": "Clothing",
+    "cost": 161.72,
+    "price": 254.75,
+    "stock_quantity": 427
+  },
+  {
+    "product_id": "PROD_0066",
+    "product_name": "Portable Yoga Mat",
+    "category": "Home & Kitchen",
+    "cost": 119.5,
+    "price": 156.77,
+    "stock_quantity": 33
+  },
+  {
+    "product_id": "PROD_0067",
+    "product_name": "Wireless Water Bottle",
+    "category": "Beauty",
+    "cost": 186.96,
+    "price": 367.92,
+    "stock_quantity": 468
+  },
+  {
+    "product_id": "PROD_0068",
+    "product_name": "Heavy-Duty Coffee Maker",
+    "category": "Clothing",
+    "cost": 58.3,
+    "price": 83.22,
+    "stock_quantity": 95
+  },
+  {
+    "product_id": "PROD_0069",
+    "product_name": "Smart Blender",
+    "category": "Home & Kitchen",
+    "cost": 167.3,
+    "price": 263.72,
+    "stock_quantity": 252
+  },
+  {
+    "product_id": "PROD_0070",
+    "product_name": "Wireless Coffee Maker",
+    "category": "Home & Kitchen",
+    "cost": 114.06,
+    "price": 205.59,
+    "stock_quantity": 153
+  },
+  {
+    "product_id": "PROD_0071",
+    "product_name": "Smart Water Bottle",
+    "category": "Clothing",
+    "cost": 191.43,
+    "price": 437.32,
+    "stock_quantity": 251
+  },
+  {
+    "product_id": "PROD_0072",
+    "product_name": "Smart Smartwatch",
+    "category": "Electronics",
+    "cost": 181.82,
+    "price": 370.59,
+    "stock_quantity": 306
+  },
+  {
+    "product_id": "PROD_0073",
+    "product_name": "Smart Smartwatch",
+    "category": "Beauty",
+    "cost": 150.39,
+    "price": 294.07,
+    "stock_quantity": 418
+  },
+  {
+    "product_id": "PROD_0074",
+    "product_name": "Smart Coffee Maker",
+    "category": "Sports & Outdoors",
+    "cost": 28.32,
+    "price": 52.85,
+    "stock_quantity": 29
+  },
+  {
+    "product_id": "PROD_0075",
+    "product_name": "Eco-friendly Coffee Maker",
+    "category": "Electronics",
+    "cost": 33.5,
+    "price": 60.28,
+    "stock_quantity": 139
+  },
+  {
+    "product_id": "PROD_0076",
+    "product_name": "Wireless Backpack",
+    "category": "Home & Kitchen",
+    "cost": 75.43,
+    "price": 152.91,
+    "stock_quantity": 271
+  },
+  {
+    "product_id": "PROD_0077",
+    "product_name": "Ultra Mechanical Keyboard",
+    "category": "Sports & Outdoors",
+    "cost": 129.59,
+    "price": 168.45,
+    "stock_quantity": 385
+  },
+  {
+    "product_id": "PROD_0078",
+    "product_name": "Smart Backpack",
+    "category": "Beauty",
+    "cost": 37.59,
+    "price": 60.87,
+    "stock_quantity": 357
+  },
+  {
+    "product_id": "PROD_0079",
+    "product_name": "Ultra Headphones",
+    "category": "Clothing",
+    "cost": 139.23,
+    "price": 184.42,
+    "stock_quantity": 265
+  },
+  {
+    "product_id": "PROD_0080",
+    "product_name": "Ultra Mechanical Keyboard",
+    "category": "Clothing",
+    "cost": 59.88,
+    "price": 132.48,
+    "stock_quantity": 79
+  },
+  {
+    "product_id": "PROD_0081",
+    "product_name": "Compact Blender",
+    "category": "Beauty",
+    "cost": 103.16,
+    "price": 235.31,
+    "stock_quantity": 425
+  },
+  {
+    "product_id": "PROD_0082",
+    "product_name": "Pro Water Bottle",
+    "category": "Books",
+    "cost": 190.74,
+    "price": 438.68,
+    "stock_quantity": 469
+  },
+  {
+    "product_id": "PROD_0083",
+    "product_name": "Portable Desk Lamp",
+    "category": "Home & Kitchen",
+    "cost": 19.9,
+    "price": 45.06,
+    "stock_quantity": 353
+  },
+  {
+    "product_id": "PROD_0084",
+    "product_name": "Heavy-Duty Yoga Mat",
+    "category": "Home & Kitchen",
+    "cost": 75.7,
+    "price": 171.24,
+    "stock_quantity": 88
+  },
+  {
+    "product_id": "PROD_0085",
+    "product_name": "Ergonomic Coffee Maker",
+    "category": "Beauty",
+    "cost": 143.43,
+    "price": 177.48,
+    "stock_quantity": 72
+  },
+  {
+    "product_id": "PROD_0086",
+    "product_name": "Pro Water Bottle",
+    "category": "Beauty",
+    "cost": 139.17,
+    "price": 222.62,
+    "stock_quantity": 390
+  },
+  {
+    "product_id": "PROD_0087",
+    "product_name": "Premium Headphones",
+    "category": "Clothing",
+    "cost": 157.89,
+    "price": 205.42,
+    "stock_quantity": 55
+  },
+  {
+    "product_id": "PROD_0088",
+    "product_name": "Portable Mechanical Keyboard",
+    "category": "Home & Kitchen",
+    "cost": 11.39,
+    "price": 23.44,
+    "stock_quantity": 22
+  },
+  {
+    "product_id": "PROD_0089",
+    "product_name": "Pro Blender",
+    "category": "Clothing",
+    "cost": 17.92,
+    "price": 37.06,
+    "stock_quantity": 300
+  },
+  {
+    "product_id": "PROD_0090",
+    "product_name": "Pro Coffee Maker",
+    "category": "Beauty",
+    "cost": 180.73,
+    "price": 260.29,
+    "stock_quantity": 482
+  },
+  {
+    "product_id": "PROD_0091",
+    "product_name": "Compact Blender",
+    "category": "Clothing",
+    "cost": 59.09,
+    "price": 115.44,
+    "stock_quantity": 258
+  },
+  {
+    "product_id": "PROD_0092",
+    "product_name": "Wireless Yoga Mat",
+    "category": "Clothing",
+    "cost": 116.2,
+    "price": 154.41,
+    "stock_quantity": 366
+  },
+  {
+    "product_id": "PROD_0093",
+    "product_name": "Compact Headphones",
+    "category": "Beauty",
+    "cost": 42.35,
+    "price": 66.34,
+    "stock_quantity": 50
+  },
+  {
+    "product_id": "PROD_0094",
+    "product_name": "Portable Desk Lamp",
+    "category": "Beauty",
+    "cost": 185.23,
+    "price": 443.93,
+    "stock_quantity": 301
+  },
+  {
+    "product_id": "PROD_0095",
+    "product_name": "Eco-friendly Water Bottle",
+    "category": "Books",
+    "cost": 41.1,
+    "price": 85.31,
+    "stock_quantity": 109
+  },
+  {
+    "product_id": "PROD_0096",
+    "product_name": "Eco-friendly Mechanical Keyboard",
+    "category": "Books",
+    "cost": 105.28,
+    "price": 182.12,
+    "stock_quantity": 56
+  },
+  {
+    "product_id": "PROD_0097",
+    "product_name": "Smart Yoga Mat",
+    "category": "Beauty",
+    "cost": 106.35,
+    "price": 196.17,
+    "stock_quantity": 20
+  },
+  {
+    "product_id": "PROD_0098",
+    "product_name": "Portable Blender",
+    "category": "Beauty",
+    "cost": 21.04,
+    "price": 38.75,
+    "stock_quantity": 159
+  },
+  {
+    "product_id": "PROD_0099",
+    "product_name": "Premium Backpack",
+    "category": "Books",
+    "cost": 138.97,
+    "price": 318.72,
+    "stock_quantity": 96
+  },
+  {
+    "product_id": "PROD_0100",
+    "product_name": "Eco-friendly Coffee Maker",
+    "category": "Electronics",
+    "cost": 172.07,
+    "price": 406.63,
+    "stock_quantity": 345
+  },
+  {
+    "product_id": "PROD_0101",
+    "product_name": "Pro Mechanical Keyboard",
+    "category": "Clothing",
+    "cost": 100.87,
+    "price": 134.84,
+    "stock_quantity": 202
+  },
+  {
+    "product_id": "PROD_0102",
+    "product_name": "Ultra Mechanical Keyboard",
+    "category": "Home & Kitchen",
+    "cost": 83.12,
+    "price": 163.56,
+    "stock_quantity": 499
+  },
+  {
+    "product_id": "PROD_0103",
+    "product_name": "Premium Mechanical Keyboard",
+    "category": "Clothing",
+    "cost": 43.82,
+    "price": 63.99,
+    "stock_quantity": 429
+  },
+  {
+    "product_id": "PROD_0104",
+    "product_name": "Heavy-Duty Blender",
+    "category": "Home & Kitchen",
+    "cost": 87.82,
+    "price": 162.37,
+    "stock_quantity": 387
+  },
+  {
+    "product_id": "PROD_0105",
+    "product_name": "Portable Blender",
+    "category": "Books",
+    "cost": 158.95,
+    "price": 323.78,
+    "stock_quantity": 248
+  },
+  {
+    "product_id": "PROD_0106",
+    "product_name": "Pro Backpack",
+    "category": "Books",
+    "cost": 104.73,
+    "price": 145.74,
+    "stock_quantity": 254
+  },
+  {
+    "product_id": "PROD_0107",
+    "product_name": "Wireless Mechanical Keyboard",
+    "category": "Books",
+    "cost": 50.01,
+    "price": 121.28,
+    "stock_quantity": 347
+  },
+  {
+    "product_id": "PROD_0108",
+    "product_name": "Eco-friendly Coffee Maker",
+    "category": "Home & Kitchen",
+    "cost": 10.22,
+    "price": 14.64,
+    "stock_quantity": 318
+  },
+  {
+    "product_id": "PROD_0109",
+    "product_name": "Compact Smartwatch",
+    "category": "Books",
+    "cost": 126.53,
+    "price": 276.88,
+    "stock_quantity": 103
+  },
+  {
+    "product_id": "PROD_0110",
+    "product_name": "Compact Desk Lamp",
+    "category": "Sports & Outdoors",
+    "cost": 62.24,
+    "price": 114.97,
+    "stock_quantity": 279
+  },
+  {
+    "product_id": "PROD_0111",
+    "product_name": "Pro Water Bottle",
+    "category": "Books",
+    "cost": 8.45,
+    "price": 18.53,
+    "stock_quantity": 161
+  },
+  {
+    "product_id": "PROD_0112",
+    "product_name": "Ultra Yoga Mat",
+    "category": "Beauty",
+    "cost": 171.31,
+    "price": 304.13,
+    "stock_quantity": 440
+  },
+  {
+    "product_id": "PROD_0113",
+    "product_name": "Premium Coffee Maker",
+    "category": "Home & Kitchen",
+    "cost": 156.98,
+    "price": 368.92,
+    "stock_quantity": 366
+  },
+  {
+    "product_id": "PROD_0114",
+    "product_name": "Portable Yoga Mat",
+    "category": "Beauty",
+    "cost": 80.87,
+    "price": 177.37,
+    "stock_quantity": 276
+  },
+  {
+    "product_id": "PROD_0115",
+    "product_name": "Compact Headphones",
+    "category": "Books",
+    "cost": 116.58,
+    "price": 212.02,
+    "stock_quantity": 134
+  },
+  {
+    "product_id": "PROD_0116",
+    "product_name": "Eco-friendly Backpack",
+    "category": "Home & Kitchen",
+    "cost": 101.46,
+    "price": 249.81,
+    "stock_quantity": 31
+  },
+  {
+    "product_id": "PROD_0117",
+    "product_name": "Eco-friendly Blender",
+    "category": "Electronics",
+    "cost": 10.49,
+    "price": 13.2,
+    "stock_quantity": 391
+  },
+  {
+    "product_id": "PROD_0118",
+    "product_name": "Eco-friendly Desk Lamp",
+    "category": "Books",
+    "cost": 178.81,
+    "price": 293.9,
+    "stock_quantity": 179
+  },
+  {
+    "product_id": "PROD_0119",
+    "product_name": "Smart Blender",
+    "category": "Electronics",
+    "cost": 16.01,
+    "price": 24.3,
+    "stock_quantity": 466
+  },
+  {
+    "product_id": "PROD_0120",
+    "product_name": "Ultra Headphones",
+    "category": "Sports & Outdoors",
+    "cost": 139.16,
+    "price": 324.19,
+    "stock_quantity": 166
+  },
+  {
+    "product_id": "PROD_0121",
+    "product_name": "Compact Water Bottle",
+    "category": "Home & Kitchen",
+    "cost": 12.29,
+    "price": 25.26,
+    "stock_quantity": 10
+  },
+  {
+    "product_id": "PROD_0122",
+    "product_name": "Premium Blender",
+    "category": "Books",
+    "cost": 140.71,
+    "price": 276.41,
+    "stock_quantity": 165
+  },
+  {
+    "product_id": "PROD_0123",
+    "product_name": "Ergonomic Desk Lamp",
+    "category": "Books",
+    "cost": 116.65,
+    "price": 262.56,
+    "stock_quantity": 257
+  },
+  {
+    "product_id": "PROD_0124",
+    "product_name": "Smart Desk Lamp",
+    "category": "Books",
+    "cost": 163.23,
+    "price": 337.49,
+    "stock_quantity": 103
+  },
+  {
+    "product_id": "PROD_0125",
+    "product_name": "Compact Running Shoes",
+    "category": "Home & Kitchen",
+    "cost": 101.91,
+    "price": 234.55,
+    "stock_quantity": 135
+  },
+  {
+    "product_id": "PROD_0126",
+    "product_name": "Ergonomic Blender",
+    "category": "Beauty",
+    "cost": 14.27,
+    "price": 35.61,
+    "stock_quantity": 490
+  },
+  {
+    "product_id": "PROD_0127",
+    "product_name": "Eco-friendly Backpack",
+    "category": "Electronics",
+    "cost": 22.93,
+    "price": 52.68,
+    "stock_quantity": 290
+  },
+  {
+    "product_id": "PROD_0128",
+    "product_name": "Pro Backpack",
+    "category": "Sports & Outdoors",
+    "cost": 161.23,
+    "price": 293.09,
+    "stock_quantity": 411
+  },
+  {
+    "product_id": "PROD_0129",
+    "product_name": "Premium Water Bottle",
+    "category": "Home & Kitchen",
+    "cost": 63.48,
+    "price": 130.93,
+    "stock_quantity": 319
+  },
+  {
+    "product_id": "PROD_0130",
+    "product_name": "Wireless Yoga Mat",
+    "category": "Clothing",
+    "cost": 105.5,
+    "price": 218.7,
+    "stock_quantity": 295
+  },
+  {
+    "product_id": "PROD_0131",
+    "product_name": "Portable Backpack",
+    "category": "Beauty",
+    "cost": 102.34,
+    "price": 210.72,
+    "stock_quantity": 272
+  },
+  {
+    "product_id": "PROD_0132",
+    "product_name": "Heavy-Duty Headphones",
+    "category": "Sports & Outdoors",
+    "cost": 162.74,
+    "price": 375.7,
+    "stock_quantity": 102
+  },
+  {
+    "product_id": "PROD_0133",
+    "product_name": "Smart Water Bottle",
+    "category": "Books",
+    "cost": 76.03,
+    "price": 105.84,
+    "stock_quantity": 163
+  },
+  {
+    "product_id": "PROD_0134",
+    "product_name": "Premium Backpack",
+    "category": "Home & Kitchen",
+    "cost": 172.74,
+    "price": 411.89,
+    "stock_quantity": 330
+  },
+  {
+    "product_id": "PROD_0135",
+    "product_name": "Ergonomic Mechanical Keyboard",
+    "category": "Clothing",
+    "cost": 36.31,
+    "price": 75.99,
+    "stock_quantity": 98
+  },
+  {
+    "product_id": "PROD_0136",
+    "product_name": "Portable Yoga Mat",
+    "category": "Books",
+    "cost": 10.4,
+    "price": 23.26,
+    "stock_quantity": 216
+  },
+  {
+    "product_id": "PROD_0137",
+    "product_name": "Ultra Headphones",
+    "category": "Home & Kitchen",
+    "cost": 131.15,
+    "price": 163.69,
+    "stock_quantity": 404
+  },
+  {
+    "product_id": "PROD_0138",
+    "product_name": "Wireless Smartwatch",
+    "category": "Electronics",
+    "cost": 161.69,
+    "price": 332.48,
+    "stock_quantity": 28
+  },
+  {
+    "product_id": "PROD_0139",
+    "product_name": "Pro Water Bottle",
+    "category": "Home & Kitchen",
+    "cost": 172.62,
+    "price": 225.98,
+    "stock_quantity": 343
+  },
+  {
+    "product_id": "PROD_0140",
+    "product_name": "Ultra Running Shoes",
+    "category": "Electronics",
+    "cost": 133.2,
+    "price": 175.48,
+    "stock_quantity": 292
+  },
+  {
+    "product_id": "PROD_0141",
+    "product_name": "Heavy-Duty Yoga Mat",
+    "category": "Home & Kitchen",
+    "cost": 148.22,
+    "price": 357.63,
+    "stock_quantity": 254
+  },
+  {
+    "product_id": "PROD_0142",
+    "product_name": "Eco-friendly Desk Lamp",
+    "category": "Sports & Outdoors",
+    "cost": 177.49,
+    "price": 267.92,
+    "stock_quantity": 377
+  },
+  {
+    "product_id": "PROD_0143",
+    "product_name": "Premium Running Shoes",
+    "category": "Clothing",
+    "cost": 81.04,
+    "price": 176.09,
+    "stock_quantity": 54
+  },
+  {
+    "product_id": "PROD_0144",
+    "product_name": "Smart Blender",
+    "category": "Electronics",
+    "cost": 39.16,
+    "price": 96.37,
+    "stock_quantity": 251
+  },
+  {
+    "product_id": "PROD_0145",
+    "product_name": "Compact Water Bottle",
+    "category": "Books",
+    "cost": 109.03,
+    "price": 230.0,
+    "stock_quantity": 349
+  },
+  {
+    "product_id": "PROD_0146",
+    "product_name": "Ultra Desk Lamp",
+    "category": "Books",
+    "cost": 53.04,
+    "price": 82.8,
+    "stock_quantity": 366
+  },
+  {
+    "product_id": "PROD_0147",
+    "product_name": "Heavy-Duty Headphones",
+    "category": "Beauty",
+    "cost": 76.71,
+    "price": 122.78,
+    "stock_quantity": 339
+  },
+  {
+    "product_id": "PROD_0148",
+    "product_name": "Ergonomic Backpack",
+    "category": "Sports & Outdoors",
+    "cost": 160.79,
+    "price": 204.38,
+    "stock_quantity": 196
+  },
+  {
+    "product_id": "PROD_0149",
+    "product_name": "Pro Yoga Mat",
+    "category": "Clothing",
+    "cost": 65.31,
+    "price": 159.75,
+    "stock_quantity": 439
+  },
+  {
+    "product_id": "PROD_0150",
+    "product_name": "Smart Backpack",
+    "category": "Electronics",
+    "cost": 91.27,
+    "price": 110.46,
+    "stock_quantity": 479
+  }
+]
